@@ -29,6 +29,7 @@ $nmap->getServices();
 ```
 
 ***-sn*** (Disable port scan - same with -sP)
+
 This method cannot be use with other scan type. See nmap help for more information.
 ```php
 $nmap->disablePortScan();
