@@ -34,7 +34,7 @@ This method cannot be use with other scan type. See nmap help for more informati
 $nmap->disablePortScan();
 ```
 
-***-p [ports]*** (select port scan - see more for nmap help)
+***-p [ports]*** (select port scan - see nmap help for more infomation)
 ```php
 $nmap->scanPorts('22,80,443');
 ```
